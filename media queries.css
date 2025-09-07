@@ -1,0 +1,58 @@
+/* RESPONSIVE SECTION */
+@media (max-width:991px) {
+.herosec{
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: px;
+   
+}
+.hamburger{
+    display: block;
+    margin-top:20px ;
+    margin-right: 30px;
+    width: 20px;
+    height: 20px;
+    font-size: larger;
+    color: black;
+}
+.right{
+    display: none;
+}
+.button{
+    margin-bottom: 70px;
+     
+    margin-right:100px;
+    }
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-size: 30px;
+    color: #363958;
+    padding: 0px;
+    margin: 0px;
+    font-weight: 500;
+    line-height: 1.1;
+}
+p {
+    
+    font-weight: bold;
+    font-size: medium;
+}
+.orange{
+}
+    .hero{
+        
+
+    }
+.hero img{
+    width: 60%;
+    margin-left: 100px;
+
+
+}
+.products{
+    
+    
+}
+}
