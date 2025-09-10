@@ -1,58 +1,253 @@
-/* RESPONSIVE SECTION */
-@media (max-width:991px) {
-.herosec{
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: px;
-   
-}
-.hamburger{
-    display: block;
-    margin-top:20px ;
-    margin-right: 30px;
-    width: 20px;
-    height: 20px;
-    font-size: larger;
-    color: black;
-}
-.right{
+/* Tablet screens */
+@media (max-width: 1295px) {
+    nav ul {
     display: none;
+  }
+  
+  .hamburger {
+    display: block;
+    color: black;
+    margin-top: 20px;
+  }
+  h1 {
+    font-size: 3rem;
+  }
+  .herosec {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero img{
+     max-width: 50%;
+  height: auto;
 }
-.button{
-    margin-bottom: 70px;
-     
-    margin-right:100px;
-    }
-h1 {
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: bolder;
-    font-size: 30px;
-    color: #363958;
-    padding: 0px;
-    margin: 0px;
-    font-weight: 500;
-    line-height: 1.1;
-}
-p {
-    
-    font-weight: bold;
-    font-size: medium;
-}
-.orange{
-}
-    .hero{
-        
-
-    }
-.hero img{
-    width: 60%;
-    margin-left: 100px;
+  #big{
+padding: 12px 100px;
+font-size: large;
 
 
-}
-.products{
+  }
+  .nike ,.sneakers, .basketball, .fshoe1,.fshoe2,.fshoe3{
+  flex: 1 1 30%;
+    max-width: 50%;
+  }
+  .mob {
+    flex-direction: column;
+    align-items: center;
+  }
     
+  .basketball,.fshoe3 {
     
+    flex: 1 1 100%;       /* ek card full row */
+    max-width: 70%;
+    text-align: center;   /* text beech me */
+  }
+
+  .basketball img {
+    display: block;
+    margin: 0 auto;       /* image bhi center ho jaye */
+    max-width: 80%;       /* image chhoti screen pe thoda chhota ho */
+    height: auto;
+  }
+
+ .fshoe3 img {
+    display: block;
+    margin: 0 auto;       /* image bhi center ho jaye */
+    max-width: 80%;       /* image chhoti screen pe thoda chhota ho */
+    height: auto;
+  }
+  .mob{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+  
 }
+
+/* Mobile screens */
+@media (max-width: 767px) {
+  nav ul {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  .hero img{
+     max-width: 60%;
+  height: auto;
+}
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
+  .nike, .sneakers, .basketball,
+  .fshoe1, .fshoe2, .fshoe3 {
+    
+       width: 90%;               /* screen ke 90% tak card */
+    max-width: 80%;         /* 400px se zyada na ho */
+    margin-bottom: 20px;      /* neeche gap */
+    text-align: center;       /* text aur button center */
+  }
+  .nike img{
+    
+      width:90%;              /* card ke andar adjust ho */
+    max-width: 80%;         /* zyada badi na ho */
+    height: auto;             /* proportion theek rahe */
+    display: block;
+    margin: 0 auto;           /* hamesha center */  
+  
+    
+  } .sneakers img{
+    
+      width:90%;              /* card ke andar adjust ho */
+    max-width: 80%;         /* zyada badi na ho */
+    height: auto;             /* proportion theek rahe */
+    display: block;
+    margin: 0 auto;           /* hamesha center */  
+  
+    
+  } .basketball img{
+    
+      width:90%;              /* card ke andar adjust ho */
+    max-width: 80%;         /* zyada badi na ho */
+    height: auto;             /* proportion theek rahe */
+    display: block;
+    margin: 0 auto;           /* hamesha center */  
+  
+    
+  } .fshoe1 img{
+    
+      width:90%;              /* card ke andar adjust ho */
+    max-width: 80%;         /* zyada badi na ho */
+    height: auto;             /* proportion theek rahe */
+    display: block;
+    margin: 0 auto;           /* hamesha center */  
+  
+    
+  } .fshoe2 img{
+    
+      width:90%;              /* card ke andar adjust ho */
+    max-width: 80%;         /* zyada badi na ho */
+    height: auto;             /* proportion theek rahe */
+    display: block;
+    margin: 0 auto;           /* hamesha center */  
+  
+    
+  } .fshoe3 img{
+    
+      width:90%;              /* card ke andar adjust ho */
+    max-width: 80%;         /* zyada badi na ho */
+    height: auto;             /* proportion theek rahe */
+    display: block;
+    margin: 0 auto;           /* hamesha center */  
+  
+    
+  }
+}
+
+/* Very small screens */
+@media (max-width: 500px) {
+  
+  .logo{
+    margin-top: 20px;
+    font-size: 2.5rem;
+  }
+  .logo img{
+   width:20% ;
+   height: auto;
+  }
+  .hamburger{
+    font-size: 1rem;
+  }
+  h1 {
+    font-size: 1.4rem;
+    line-height: 1.4;
+  }
+  h4{
+    font-size: 0.9rem;
+  }
+  p{
+    font-size: 0.8rem;
+  }
+  h3{
+    font-size: 1.3rem;
+  }
+  
+
+  /* Navbar adjustments */
+  .logo {
+    font-size: 1rem;
+    gap: 4px;
+  }
+  nav {
+    padding: 10px 15px;
+  }
+
+  /* Hero section */
+  .herosec {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 30px 10px;
+  }
+  .hero img {
+    width: 100%;
+  }
+  .btn {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+  }
+
+  /* Products grid */
+  .products {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  .nike, .sneakers, .basketball,
+  .fshoe1, .fshoe2, .fshoe3 {
+    max-width: 95%;
+    margin-top: 15px;
+  }
+  
+
+  /* Info boxes */
+  .box3{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+  
+  }
+  .b1, .b2, .b3{
+    
+flex: 1;
+max-width:65% ;
+height: auto;
+align-items: center;
+  }
+
+  /* Newsletter */
+  .input {
+    width: 90vw;
+    padding: 15px;
+    margin: 20px 10px;
+  }
+  .inp {
+    width: 70%;
+    margin: 10px 0;
+    padding: 10px;
+  }
+  #subbtn {
+    width: 50%;
+    margin-top: 10px;
+    border-radius: 10%;
+  }
+
+  /* Footer */
+   .parent {
+    align-items: center;
+    gap: 15px; 
+  }
+
 }

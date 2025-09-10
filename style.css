@@ -23,7 +23,7 @@ nav {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.20);
     display: flex;
     justify-content: space-between;
-padding: 10px 5%;
+padding: 5px 5%;
     position:sticky;
     top:0;
     z-index:1000;
@@ -33,6 +33,7 @@ padding: 10px 5%;
 ul {
     display: flex;
     gap: 40px;
+    margin-top: 20px;
     
 }
 
@@ -62,7 +63,7 @@ span {
 
 }
 .hero img{
-     max-width: 100%;
+     max-width: 70%;
   height: auto;
 }
 
@@ -96,6 +97,7 @@ h1 {
     color: #fff;
     cursor: pointer;
     margin-top: 20px;
+    gap: 30px;
 }
 
 .button {
@@ -107,7 +109,8 @@ h1 {
     display: flex;
     gap: 20px;
     justify-content: center;
-    flex-wrap: ;
+    flex-wrap: wrap;
+    
     padding: 20px 5%;
 }
 
@@ -115,21 +118,22 @@ h1 {
     background-color: #e5e9ec;
 }
 
-.nike {
+.nike ,.sneakers, .basketball, .fshoe1,.fshoe2,.fshoe3 {
     background-color: white;
     width: 25%;
     height: 500px;
     border: 20px solid white;
     border-radius: 30px;
     margin-top: 30px;
+    flex:1 1 300px;
     box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
 
 }
 
 .img {
-    background-color: #e5e9ec;
-    width: 100%;
-    height: 70%;
+  background-color: #e5e9ec;
+  width: 100%;
+  height: auto;
 }
 
 h3 {
@@ -163,55 +167,7 @@ h4 {
 
 }
 
-.sneakers {
-    background-color: white;
-    width: 25%;
-    height: 500px;
-    border: 20px solid white;
-    border-radius: 30px;
-    margin-top: 30px;
-    box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
-}
 
-.basketball {
-    background-color: white;
-    width: 25%;
-    height: 500px;
-    border: 20px solid white;
-    border-radius: 30px;
-    margin-top: 30px;
-    box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
-}
-
-.fshoe1 {
-    background-color: white;
-    width: 25%;
-    height: 500px;
-    border: 20px solid white;
-    border-radius: 30px;
-    margin-top: 30px;
-    box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
-}
-
-.fshoe2 {
-    background-color: white;
-    width: 25%;
-    height: 500px;
-    border: 20px solid white;
-    border-radius: 30px;
-    margin-top: 30px;
-    box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
-}
-
-.fshoe3 {
-    background-color: white;
-    width: 25%;
-    height: 500px;
-    border: 20px solid white;
-    border-radius: 30px;
-    margin-top: 30px;
-    box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
-}
 
 .imgsec2 {
     background-color: white;
@@ -219,13 +175,20 @@ h4 {
     height: 70%;
 }
 
+.box3{
+    margin-left: 5%;
+    flex-wrap: wrap;
+    
+}
 .b1 {
     display: flex;
+
     background-color: white;
-    width: 500px;
+    width: 100%;
     border-radius: 20px;
     margin-top: 30px;
     box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
 }
 
 .b2 {
@@ -235,6 +198,7 @@ h4 {
     border-radius: 30px;
     margin-top: 30px;
     box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
 }
 
 .b3 {
@@ -244,37 +208,41 @@ h4 {
     border-radius: 20px;
     margin-top: 30px;
     box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
 }
 
 .mob {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 50px;
 }
 
-.mobpic {
-    margin-top: 30px;
+.mobpic img {
+  max-width: 70%;
+  height: auto;
+  margin-top: 30px;
+  margin-left: 10%;
 }
 
 #subbtn {
     background-color: #2135ce;
-    padding: 12px 10px;
-    border: none;
-    color: #fff;
-    font-weight: 400;
-    cursor: pointer;
-    margin-left: -55px;
+  padding: 12px 20px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  margin-left: -5px;
 }
 
 
 .input {
     background-color: white;
-    width: 1000px;
-    height: 200px;
-    border-radius: 20px;
-    margin-top: 50px;
-    margin-bottom: 50px;
-    box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  width: 90%;
+  border-radius: 20px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  box-shadow: -11px 15px 34px -4px rgba(0, 0, 0, 0.1);
     
 }
 
@@ -287,9 +255,9 @@ h4 {
 }
 .inp{
    padding: 10px 15px;
-    margin: 70px 50px 30px 220px;
-    text-align: left ;
-    width: 500px;
+  width: 70%;
+  max-width: 400px;
+  margin-top: 20px;
 
 
 }
@@ -299,17 +267,21 @@ h4 {
 }
 
 .parent {
-    display: flex;
-    justify-content: center;
-    gap: 150px;
+     display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  padding: 40px 5%;
+  background: #f5f5f5;
 
 
 
 }
 
 .copyright {
-    text-align: center;
-    margin-top: 30px;
+ text-align: center;
+  margin: 20px 0;
+  font-size: 14px;
 }
 
 pre {
@@ -321,8 +293,6 @@ pre {
 .div4 {
     margin-top: 0px;
 }
-.container{
-    display: hidden;
-}
+
 
 
